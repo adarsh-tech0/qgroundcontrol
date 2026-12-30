@@ -11,7 +11,7 @@ set(QGC_APP_NAME
     CACHE STRING "App Name" FORCE
 )
 set(QGC_ANDROID_PACKAGE_NAME
-    "org.mavlink.customqgroundcontrol"
+    "com.vyomax.groundcontrol"
     CACHE STRING "Android package identifier" FORCE
 )
 
