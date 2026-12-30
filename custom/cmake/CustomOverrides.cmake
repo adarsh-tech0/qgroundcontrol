@@ -69,6 +69,6 @@ set(QGC_DISABLE_BETAFLIGHT_PLUGIN_FACTORY
 
 # Implement custom PX4 plugin factory
 set(QGC_DISABLE_PX4_PLUGIN_FACTORY
-    ON
+    OFF
     CACHE BOOL "Disable PX4 Plugin Factory" FORCE
 )
