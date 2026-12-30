@@ -7,7 +7,7 @@
 # Application Branding
 # ----------------------------------------------------------------------------
 set(QGC_APP_NAME
-    "Custom-QGroundControl"
+    "VYOMA X"
     CACHE STRING "App Name" FORCE
 )
 set(QGC_ANDROID_PACKAGE_NAME
